@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "E:/HMos/hubhub/signing/hubhub.p12",
+          "storePassword": "0000001A07FA03BD08238367F4DD960D20ADF087946BD4CBBDB577515A45387E92F19AC1D751668742EC",
+          "keyAlias": "hubhub",
+          "keyPassword": "0000001A856F7080949E3F0BB72343FF16973B180BE57CF8E8E70AEA0ED6FCEAD29CC059C938FB741598",
+          "signAlg": "SHA256withECDSA",
+          "profile": "E:/HMos/hubhub/signing/HubHub_Release_ProfileRelease.p7b",
+          "certpath": "E:/HMos/hubhub/signing/HubHub_Release.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.0(20)",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
